@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="100%" role="img" aria-label="Reverse Studio Closing Signal">
+  <defs>
+    <linearGradient id="bgFooter" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080b12" />
+      <stop offset="50%" stop-color="#0d131f" />
+      <stop offset="100%" stop-color="#080b12" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#a78bfa" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+      @keyframes waveShift {
+        from { stroke-dashoffset: 140; }
+        to { stroke-dashoffset: 0; }
+      }
+      .pulse-wave { stroke-dasharray: 28 12; animation: waveShift 3s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="106.5" rx="14" fill="url(#bgFooter)" stroke="#1e293b" stroke-width="1.5" />
+  <path d="M 40 72 Q 180 28, 340 72 T 640 72 T 940 72 T 1160 72" fill="none" stroke="#1e293b" stroke-width="1.4" opacity="0.55" />
+  <path d="M 40 72 Q 180 28, 340 72 T 640 72 T 940 72 T 1160 72" fill="none" stroke="url(#waveGrad)" stroke-width="2" class="pulse-wave" />
+
+  <text x="600" y="42" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" letter-spacing="1.2" class="sans">
+    BUILT IN REVERSE · DESIGNED WITH PRECISION · CODEWITHDIPESHH
+  </text>
+  <text x="600" y="90" text-anchor="middle" fill="#64748b" font-size="10.5" letter-spacing="1.5" class="mono">
+    MERN STACK · FIGMA · REACT · CLOUD · OPEN FOR COLLABORATION
+  </text>
+</svg>
