@@ -1,1 +1,209 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1000" height="370" rx="18" fill="#13112b"/><text x="50" y="82" font-size="54" fill="#eef0ff" font-family="Segoe UI,Ubuntu,Arial,sans-serif" font-weight="700">Dipesh Verma</text><text x="52" y="118" font-size="21" fill="#5eead4" font-family="Segoe UI,Ubuntu,Arial,sans-serif" >Creative MERN Stack Developer</text><g transform="translate(950,70) scale(-1,1)"><text x="0" y="0" font-size="30" fill="#f472b6" font-family="Consolas,Menlo,monospace" >think in reverse</text></g><text x="950" y="112" font-size="30" fill="#eef0ff" font-family="Consolas,Menlo,monospace" text-anchor="end">think in reverse</text><path id="req" d="M140 210H860" stroke="#5eead4" stroke-width="2" stroke-dasharray="6 8" fill="none"/><path id="res" d="M860 320H140" stroke="#f472b6" stroke-width="2" stroke-dasharray="6 8" fill="none"/><path d="M140 210V320M860 210V320" stroke="#3b376b" stroke-width="2"/><rect x="50" y="230" width="180" height="70" rx="12" fill="#201d45" stroke="#4c4788"/><text x="140" y="262" font-size="23" fill="#eef0ff" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle" font-weight="700">React</text><text x="140" y="286" font-size="14" fill="#a7a3d6" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle">the interface</text><path d="M140 210V230M140 300V320" stroke="#4c4788" stroke-width="2"/><rect x="290" y="230" width="180" height="70" rx="12" fill="#201d45" stroke="#4c4788"/><text x="380" y="262" font-size="23" fill="#eef0ff" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle" font-weight="700">Express</text><text x="380" y="286" font-size="14" fill="#a7a3d6" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle">the routes</text><path d="M380 210V230M380 300V320" stroke="#4c4788" stroke-width="2"/><rect x="530" y="230" width="180" height="70" rx="12" fill="#201d45" stroke="#4c4788"/><text x="620" y="262" font-size="23" fill="#eef0ff" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle" font-weight="700">Node.js</text><text x="620" y="286" font-size="14" fill="#a7a3d6" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle">the runtime</text><path d="M620 210V230M620 300V320" stroke="#4c4788" stroke-width="2"/><rect x="770" y="230" width="180" height="70" rx="12" fill="#201d45" stroke="#4c4788"/><text x="860" y="262" font-size="23" fill="#eef0ff" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle" font-weight="700">MongoDB</text><text x="860" y="286" font-size="14" fill="#a7a3d6" font-family="Segoe UI,Ubuntu,Arial,sans-serif" text-anchor="middle">the data</text><path d="M860 210V230M860 300V320" stroke="#4c4788" stroke-width="2"/><circle r="7" fill="#5eead4"><animateMotion dur="4s" begin="0.00s" repeatCount="indefinite"><mpath href="#req"/></animateMotion></circle><circle r="7" fill="#5eead4"><animateMotion dur="4s" begin="-1.33s" repeatCount="indefinite"><mpath href="#req"/></animateMotion></circle><circle r="7" fill="#5eead4"><animateMotion dur="4s" begin="-2.67s" repeatCount="indefinite"><mpath href="#req"/></animateMotion></circle><circle r="7" fill="#f472b6"><animateMotion dur="4s" begin="0.00s" repeatCount="indefinite"><mpath href="#res"/></animateMotion></circle><circle r="7" fill="#f472b6"><animateMotion dur="4s" begin="-1.33s" repeatCount="indefinite"><mpath href="#res"/></animateMotion></circle><circle r="7" fill="#f472b6"><animateMotion dur="4s" begin="-2.67s" repeatCount="indefinite"><mpath href="#res"/></animateMotion></circle><text x="500" y="194" font-size="15" fill="#5eead4" font-family="Consolas,Menlo,monospace" text-anchor="middle">request</text><text x="500" y="344" font-size="15" fill="#f472b6" font-family="Consolas,Menlo,monospace" text-anchor="middle">esnopser</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjOGFlNTQxZS02ZWEyLTQ2MjQtYTU1ZS0wYzk1OTU1NmRlOWUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLkj70DDwZYW6eCNCF7mZfYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNzI1ZDYzNS1iZTI4LTQ0OGEtOGQ2YS0zMWM5NGJiOGI5ZDBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9zNHbUFzvT11vmj3AesONAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggmFlj8SDyUpZt9cuE4ZVCcKTAeXtpYEWuRtQxWE11z7ykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKBrt91HAthbrU5LK/IK39sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIByx3AE3faDcMY4BcV94bi2rZIPvkvdslLDz7Wy5eEy2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQ9BZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM4YWU1NDFlLTZlYTItNDYyNC1hNTVlLTBjOTU5NTU2ZGU5ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZlZTA0MjdkLTM2OTYtNGVhZS05N2EyLTYwMDkwM2M0OTlhOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCYWWPxIPJSlm31y4ThlUJwpMB5e2lgRa5G1DFYTXXPvKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggYvtTF0w6LtERYN4JrSGgqo8wbnIX8BkFqf2iRGwVsFSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvK/9PYYX1AHhhaW84WS4c3Pqx/m3nkGykQq46QSBRTJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCgFEGRfkD+xCR1+e3eTUhL0LZw9VaDG9IO2Y7XYL+An1kvlTQTNV+4khRPYNnsRfUz1twM1rhA3+KDuUSWLeAE=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" role="img" aria-label="Dipesh Verma GitHub Profile Hero Bento">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d131f" />
+      <stop offset="100%" stop-color="#080b12" />
+    </linearGradient>
+    <radialGradient id="visorGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#080b12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="gridPattern" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.4" />
+    </pattern>
+    <clipPath id="portraitClip">
+      <circle cx="215" cy="188" r="102" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.88); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes scan {
+        0% { transform: translateY(-95px); }
+        50% { transform: translateY(95px); }
+        100% { transform: translateY(-95px); }
+      }
+      @keyframes floatGlyph {
+        0%, 100% { transform: translateY(0px); opacity: 0.7; }
+        50% { transform: translateY(-5px); opacity: 1; }
+      }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .beacon { animation: pulse 2.2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      .orbit { animation: spinSlow 28s linear infinite; transform-origin: 215px 188px; }
+      .scanline { animation: scan 5.5s ease-in-out infinite; }
+      .glyph1 { animation: floatGlyph 3.6s ease-in-out infinite; }
+      .glyph2 { animation: floatGlyph 4.2s ease-in-out 0.8s infinite; }
+    </style>
+  </defs>
+
+  <!-- LEFT PANEL: TERMINAL PORTRAIT WINDOW (0..430) -->
+  <g>
+    <rect x="0.75" y="0.75" width="428.5" height="388.5" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
+    <rect x="28" y="0.75" width="374" height="2" rx="1" fill="url(#accentGrad)" opacity="0.85" />
+
+    <!-- Terminal Title Bar -->
+    <line x1="1" y1="40" x2="429" y2="40" stroke="#1e293b" stroke-width="1" />
+    <circle cx="22" cy="20.5" r="5" fill="#ff5f56" />
+    <circle cx="39" cy="20.5" r="5" fill="#ffbd2e" />
+    <circle cx="56" cy="20.5" r="5" fill="#27c93f" />
+    <text x="410" y="24.5" text-anchor="end" fill="#64748b" font-size="11" class="mono">dipesh@reverse: ~/portrait.sh</text>
+
+    <!-- Terminal Viewport -->
+    <rect x="14" y="48" width="402" height="284" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
+    <rect x="14" y="48" width="402" height="284" rx="10" fill="url(#gridPattern)" />
+    <circle cx="215" cy="188" r="126" fill="url(#visorGlow)" />
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 26 68 L 26 58 L 36 58 M 404 68 L 404 58 L 394 58 M 26 312 L 26 322 L 36 322 M 404 312 L 404 322 L 394 322" fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-opacity="0.6" />
+    <text x="42" y="69" fill="#475569" font-size="9.5" class="mono">SYS // CODEWITHDIPESHH</text>
+    <text x="388" y="69" text-anchor="end" fill="#22d3ee" font-size="9.5" class="mono" opacity="0.85">MODE: REVERSE</text>
+
+    <!-- Outer Orbit Ring -->
+    <circle cx="215" cy="188" r="110" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="6 8 2 8" stroke-opacity="0.38" class="orbit" />
+    <circle cx="215" cy="188" r="102" fill="#090e17" stroke="#1e293b" stroke-width="1.4" />
+
+    <!-- Stylized Cyber-Developer Vector Portrait inside Clip -->
+    <g clip-path="url(#portraitClip)">
+      <path d="M 115 160 L 148 160 L 160 172 M 315 160 L 282 160 L 270 172 M 120 228 L 156 228" fill="none" stroke="#1e293b" stroke-width="1.2" />
+      <circle cx="148" cy="160" r="2.2" fill="#22d3ee" opacity="0.5" />
+      <circle cx="282" cy="160" r="2.2" fill="#a78bfa" opacity="0.5" />
+
+      <path d="M 132 300 C 138 250, 166 232, 215 232 C 264 232, 292 250, 298 300 Z" fill="#111827" stroke="url(#accentGrad)" stroke-width="1.8" />
+      <path d="M 176 236 L 215 272 L 254 236" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.65" />
+      <line x1="215" y1="272" x2="215" y2="298" stroke="#334155" stroke-width="1.2" />
+
+      <rect x="200" y="210" width="30" height="28" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.2" />
+
+      <path d="M 173 164 C 173 125, 257 125, 257 164 L 257 184 C 257 208, 238 223, 215 223 C 192 223, 173 208, 173 184 Z" fill="#0f172a" stroke="#64748b" stroke-width="1.5" />
+      <path d="M 168 166 C 166 136, 185 114, 216 113 C 244 112, 264 132, 262 166 C 254 148, 236 140, 212 142 C 193 144, 178 153, 168 166 Z" fill="#1e293b" stroke="url(#accentGrad)" stroke-width="1.5" />
+
+      <rect x="179" y="164" width="31" height="17" rx="4" fill="#062836" stroke="#22d3ee" stroke-width="1.8" />
+      <rect x="220" y="164" width="31" height="17" rx="4" fill="#1a1235" stroke="#a78bfa" stroke-width="1.8" />
+      <line x1="210" y1="171" x2="220" y2="171" stroke="#94a3b8" stroke-width="1.8" />
+      <line x1="184" y1="177" x2="193" y2="167" stroke="#67e8f9" stroke-width="1.4" opacity="0.7" />
+      <line x1="225" y1="177" x2="234" y2="167" stroke="#c4b5fd" stroke-width="1.4" opacity="0.7" />
+
+      <path d="M 205 198 Q 215 204 225 198" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
+
+      <rect x="110" y="176" width="210" height="22" fill="url(#scanGrad)" class="scanline" />
+    </g>
+
+    <!-- Floating Code Glyphs -->
+    <g class="glyph1">
+      <rect x="52" y="128" width="44" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1" />
+      <text x="74" y="144" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700" class="mono">&lt;/&gt;</text>
+    </g>
+    <g class="glyph2">
+      <rect x="334" y="218" width="44" height="24" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1" />
+      <text x="356" y="234" text-anchor="middle" fill="#a78bfa" font-size="11" font-weight="700" class="mono">{ }</text>
+    </g>
+
+    <!-- Bottom Terminal Prompt -->
+    <line x1="1" y1="342" x2="429" y2="342" stroke="#1e293b" stroke-width="1" />
+    <text x="18" y="368" font-size="12" class="mono">
+      <tspan fill="#22d3ee" font-weight="700">dipesh@github</tspan><tspan fill="#64748b">:~$</tspan>
+      <tspan fill="#e2e8f0"> whoami </tspan><tspan fill="#a78bfa">--reverse</tspan>
+    </text>
+    <rect x="262" y="356" width="8" height="15" rx="1.5" fill="#22d3ee" class="cursor" />
+  </g>
+
+  <!-- RIGHT PANEL: SYSTEM NEOFETCH + TELEMETRY (444..1200) -->
+  <g>
+    <rect x="444.75" y="0.75" width="754.5" height="388.5" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
+    <rect x="476" y="0.75" width="692" height="2" rx="1" fill="url(#accentGrad)" opacity="0.85" />
+
+    <!-- Header Row -->
+    <text x="472" y="30" fill="#22d3ee" font-size="10.5" font-weight="700" letter-spacing="1.8" class="mono">// 01. SYSTEM_IDENTITY</text>
+    <text x="472" y="58" font-size="25" font-weight="700" fill="#f8fafc" class="sans">Dipesh Verma</text>
+    <text x="644" y="57" font-size="14" fill="#a78bfa" class="mono">@codewithdipeshh</text>
+
+    <!-- Status Pill -->
+    <rect x="1028" y="23" width="144" height="28" rx="14" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" stroke-opacity="0.65" stroke-width="1" />
+    <circle cx="1045" cy="37" r="4" fill="#10b981" class="beacon" />
+    <text x="1057" y="41" fill="#34d399" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">OPEN TO BUILD</text>
+
+    <line x1="472" y1="74" x2="1172" y2="74" stroke="#1e293b" stroke-width="1" />
+
+    <!-- Neofetch Spec Lines -->
+    <g font-size="13" class="mono">
+      <circle cx="478" cy="102" r="3" fill="#22d3ee" />
+      <text x="492" y="106" fill="#94a3b8" font-weight="600">ROLE</text>
+      <line x1="538" y1="102" x2="928" y2="102" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="106" text-anchor="end" fill="#f8fafc" font-weight="600">Creative MERN Stack Developer</text>
+
+      <circle cx="478" cy="133" r="3" fill="#a78bfa" />
+      <text x="492" y="137" fill="#94a3b8" font-weight="600">STACK</text>
+      <line x1="546" y1="133" x2="880" y2="133" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="137" text-anchor="end" fill="#e2e8f0">MongoDB · Express · React · Node.js</text>
+
+      <circle cx="478" cy="164" r="3" fill="#22d3ee" />
+      <text x="492" y="168" fill="#94a3b8" font-weight="600">CRAFT</text>
+      <line x1="546" y1="164" x2="904" y2="164" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="168" text-anchor="end" fill="#e2e8f0">Figma · HTML5 · CSS3 · Modern JS</text>
+
+      <circle cx="478" cy="195" r="3" fill="#38bdf8" />
+      <text x="492" y="199" fill="#94a3b8" font-weight="600">PORTFOLIO</text>
+      <line x1="578" y1="195" x2="958" y2="195" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="199" text-anchor="end" fill="#38bdf8" font-weight="600">dipeshh-verma.netlify.app</text>
+
+      <circle cx="478" cy="226" r="3" fill="#a78bfa" />
+      <text x="492" y="230" fill="#94a3b8" font-weight="600">CONTACT</text>
+      <line x1="562" y1="226" x2="950" y2="226" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="230" text-anchor="end" fill="#e2e8f0">dipeshverma81122@gmail.com</text>
+
+      <circle cx="478" cy="257" r="3" fill="#10b981" />
+      <text x="492" y="261" fill="#94a3b8" font-weight="600">PHILOSOPHY</text>
+      <line x1="586" y1="257" x2="958" y2="257" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="261" text-anchor="end" fill="#c4b5fd" font-weight="600">"Always think in reverse"</text>
+    </g>
+
+    <line x1="472" y1="283" x2="1172" y2="283" stroke="#1e293b" stroke-width="1" />
+
+    <!-- Bottom 4-Tile Telemetry Bar (Synced dynamically by scripts/update-profile.mjs) -->
+    <!-- @sync:telemetry-start -->
+    <g>
+      <rect x="472" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
+      <text x="488" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">ARCHITECTURE</text>
+      <text x="488" y="349" fill="#22d3ee" font-size="20" font-weight="700" class="sans">MERN</text>
+      <text x="556" y="348" fill="#475569" font-size="10.5" class="mono">FULL-STACK</text>
+
+      <rect x="650" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
+      <text x="666" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">UI / DESIGN</text>
+      <text x="666" y="349" fill="#a78bfa" font-size="20" font-weight="700" class="sans">Figma</text>
+      <text x="734" y="348" fill="#475569" font-size="10.5" class="mono">+ MOTION</text>
+
+      <rect x="828" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
+      <text x="844" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">TOOLKIT</text>
+      <text x="844" y="349" fill="#f8fafc" font-size="20" font-weight="700" class="sans">18+</text>
+      <text x="892" y="348" fill="#475569" font-size="10.5" class="mono">CLOUD &amp; DEV</text>
+
+      <rect x="1006" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
+      <text x="1022" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">LOCAL TIME</text>
+      <text x="1022" y="349" fill="#34d399" font-size="20" font-weight="700" class="sans">IST</text>
+      <text x="1062" y="348" fill="#475569" font-size="10.5" class="mono">UTC +5:30</text>
+    </g>
+    <!-- @sync:telemetry-end -->
+  </g>
+</svg>
