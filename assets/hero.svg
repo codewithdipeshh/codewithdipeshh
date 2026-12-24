@@ -1,26 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" role="img" aria-label="Dipesh Verma GitHub Profile Hero Bento">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" role="img" aria-label="Dipesh Verma — 1900s Cinematic Noir Profile Hero">
   <defs>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee" />
-      <stop offset="50%" stop-color="#818cf8" />
-      <stop offset="100%" stop-color="#a78bfa" />
+    <linearGradient id="silverRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#525252" />
+      <stop offset="50%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#525252" />
     </linearGradient>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d131f" />
-      <stop offset="100%" stop-color="#080b12" />
+    <linearGradient id="noirCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0d0d" />
+      <stop offset="100%" stop-color="#050505" />
     </linearGradient>
-    <radialGradient id="visorGlow" cx="50%" cy="48%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
-      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#080b12" stop-opacity="0" />
+    <radialGradient id="projectorSpot" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#a3a3a3" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
-      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    <linearGradient id="beamSweep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
-    <pattern id="gridPattern" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.4" />
+    <linearGradient id="noirRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#737373" />
+    </linearGradient>
+    <pattern id="filmGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#262626" stroke-width="0.65" stroke-opacity="0.45" />
     </pattern>
     <clipPath id="portraitClip">
       <circle cx="215" cy="188" r="102" />
@@ -28,13 +32,17 @@
     <style>
       .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
       @keyframes blink {
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
-      @keyframes pulse {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.45; transform: scale(0.88); }
+      @keyframes flicker {
+        0%, 100% { opacity: 1; }
+        42% { opacity: 0.92; }
+        44% { opacity: 0.55; }
+        46% { opacity: 0.98; }
+        78% { opacity: 0.85; }
       }
       @keyframes spinSlow {
         from { transform: rotate(0deg); }
@@ -46,163 +54,169 @@
         100% { transform: translateY(-95px); }
       }
       @keyframes floatGlyph {
-        0%, 100% { transform: translateY(0px); opacity: 0.7; }
+        0%, 100% { transform: translateY(0px); opacity: 0.72; }
         50% { transform: translateY(-5px); opacity: 1; }
       }
-      .cursor { animation: blink 1.1s steps(1) infinite; }
-      .beacon { animation: pulse 2.2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
-      .orbit { animation: spinSlow 28s linear infinite; transform-origin: 215px 188px; }
-      .scanline { animation: scan 5.5s ease-in-out infinite; }
-      .glyph1 { animation: floatGlyph 3.6s ease-in-out infinite; }
-      .glyph2 { animation: floatGlyph 4.2s ease-in-out 0.8s infinite; }
+      .cursor { animation: blink 1.05s steps(1) infinite; }
+      .beacon { animation: flicker 3.2s ease-in-out infinite; }
+      .orbit { animation: spinSlow 32s linear infinite; transform-origin: 215px 188px; }
+      .scanline { animation: scan 5.8s ease-in-out infinite; }
+      .glyph1 { animation: floatGlyph 3.8s ease-in-out infinite; }
+      .glyph2 { animation: floatGlyph 4.4s ease-in-out 0.9s infinite; }
     </style>
   </defs>
 
-  <!-- LEFT PANEL: TERMINAL PORTRAIT WINDOW (0..430) -->
+  <!-- LEFT PANEL: 35MM VIEWFINDER PORTRAIT (0..430) -->
   <g>
-    <rect x="0.75" y="0.75" width="428.5" height="388.5" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
-    <rect x="28" y="0.75" width="374" height="2" rx="1" fill="url(#accentGrad)" opacity="0.85" />
+    <rect x="0.75" y="0.75" width="428.5" height="388.5" rx="14" fill="url(#noirCard)" stroke="#262626" stroke-width="1.5" />
+    <rect x="28" y="0.75" width="374" height="2" rx="1" fill="url(#silverRule)" opacity="0.9" />
 
-    <!-- Terminal Title Bar -->
-    <line x1="1" y1="40" x2="429" y2="40" stroke="#1e293b" stroke-width="1" />
-    <circle cx="22" cy="20.5" r="5" fill="#ff5f56" />
-    <circle cx="39" cy="20.5" r="5" fill="#ffbd2e" />
-    <circle cx="56" cy="20.5" r="5" fill="#27c93f" />
-    <text x="410" y="24.5" text-anchor="end" fill="#64748b" font-size="11" class="mono">dipesh@reverse: ~/portrait.sh</text>
+    <!-- Cinema Gate Title Bar -->
+    <line x1="1" y1="40" x2="429" y2="40" stroke="#262626" stroke-width="1" />
+    <circle cx="22" cy="20.5" r="4.5" fill="#ffffff" />
+    <circle cx="38" cy="20.5" r="4.5" fill="#a3a3a3" />
+    <circle cx="54" cy="20.5" r="4.5" fill="#525252" />
+    <text x="410" y="24.5" text-anchor="end" fill="#737373" font-size="11" class="mono">REEL 01 // ~/portrait.sh</text>
 
-    <!-- Terminal Viewport -->
-    <rect x="14" y="48" width="402" height="284" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
-    <rect x="14" y="48" width="402" height="284" rx="10" fill="url(#gridPattern)" />
-    <circle cx="215" cy="188" r="126" fill="url(#visorGlow)" />
+    <!-- Viewfinder Viewport -->
+    <rect x="14" y="48" width="402" height="284" rx="10" fill="#040404" stroke="#1f1f1f" stroke-width="1" />
+    <rect x="14" y="48" width="402" height="284" rx="10" fill="url(#filmGrid)" />
+    <circle cx="215" cy="188" r="132" fill="url(#projectorSpot)" />
 
-    <!-- HUD Corner Brackets -->
-    <path d="M 26 68 L 26 58 L 36 58 M 404 68 L 404 58 L 394 58 M 26 312 L 26 322 L 36 322 M 404 312 L 404 322 L 394 322" fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-opacity="0.6" />
-    <text x="42" y="69" fill="#475569" font-size="9.5" class="mono">SYS // CODEWITHDIPESHH</text>
-    <text x="388" y="69" text-anchor="end" fill="#22d3ee" font-size="9.5" class="mono" opacity="0.85">MODE: REVERSE</text>
+    <!-- Film Gate Reticle Corners -->
+    <path d="M 26 68 L 26 58 L 36 58 M 404 68 L 404 58 L 394 58 M 26 312 L 26 322 L 36 322 M 404 312 L 404 322 L 394 322" fill="none" stroke="#e5e5e5" stroke-width="1.4" stroke-opacity="0.7" />
+    <text x="42" y="69" fill="#737373" font-size="9.5" class="mono">SCENE I // CODEWITHDIPESHH</text>
+    <text x="388" y="69" text-anchor="end" fill="#e5e5e5" font-size="9.5" class="mono">35MM · B&amp;W</text>
 
-    <!-- Outer Orbit Ring -->
-    <circle cx="215" cy="188" r="110" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="6 8 2 8" stroke-opacity="0.38" class="orbit" />
-    <circle cx="215" cy="188" r="102" fill="#090e17" stroke="#1e293b" stroke-width="1.4" />
+    <!-- Aperture Orbit Ring -->
+    <circle cx="215" cy="188" r="110" fill="none" stroke="#a3a3a3" stroke-width="1" stroke-dasharray="6 8 2 8" stroke-opacity="0.4" class="orbit" />
+    <circle cx="215" cy="188" r="102" fill="#070707" stroke="#404040" stroke-width="1.4" />
 
-    <!-- Stylized Cyber-Developer Vector Portrait inside Clip -->
+    <!-- Chiaroscuro Silver-Gelatin Portrait inside Clip -->
     <g clip-path="url(#portraitClip)">
-      <path d="M 115 160 L 148 160 L 160 172 M 315 160 L 282 160 L 270 172 M 120 228 L 156 228" fill="none" stroke="#1e293b" stroke-width="1.2" />
-      <circle cx="148" cy="160" r="2.2" fill="#22d3ee" opacity="0.5" />
-      <circle cx="282" cy="160" r="2.2" fill="#a78bfa" opacity="0.5" />
+      <path d="M 115 160 L 148 160 L 160 172 M 315 160 L 282 160 L 270 172 M 120 228 L 156 228" fill="none" stroke="#262626" stroke-width="1.2" />
+      <circle cx="148" cy="160" r="2.2" fill="#ffffff" opacity="0.55" />
+      <circle cx="282" cy="160" r="2.2" fill="#a3a3a3" opacity="0.55" />
 
-      <path d="M 132 300 C 138 250, 166 232, 215 232 C 264 232, 292 250, 298 300 Z" fill="#111827" stroke="url(#accentGrad)" stroke-width="1.8" />
-      <path d="M 176 236 L 215 272 L 254 236" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.65" />
-      <line x1="215" y1="272" x2="215" y2="298" stroke="#334155" stroke-width="1.2" />
+      <!-- Classic Noir Coat / Shoulders -->
+      <path d="M 132 300 C 138 250, 166 232, 215 232 C 264 232, 292 250, 298 300 Z" fill="#121212" stroke="url(#noirRim)" stroke-width="1.8" />
+      <path d="M 176 236 L 215 274 L 254 236" fill="none" stroke="#e5e5e5" stroke-width="1.5" stroke-opacity="0.7" />
+      <line x1="215" y1="274" x2="215" y2="298" stroke="#525252" stroke-width="1.2" />
 
-      <rect x="200" y="210" width="30" height="28" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.2" />
+      <!-- Neck -->
+      <rect x="200" y="210" width="30" height="28" rx="8" fill="#171717" stroke="#737373" stroke-width="1.2" />
 
-      <path d="M 173 164 C 173 125, 257 125, 257 164 L 257 184 C 257 208, 238 223, 215 223 C 192 223, 173 208, 173 184 Z" fill="#0f172a" stroke="#64748b" stroke-width="1.5" />
-      <path d="M 168 166 C 166 136, 185 114, 216 113 C 244 112, 264 132, 262 166 C 254 148, 236 140, 212 142 C 193 144, 178 153, 168 166 Z" fill="#1e293b" stroke="url(#accentGrad)" stroke-width="1.5" />
+      <!-- High-Contrast Head & Hair -->
+      <path d="M 173 164 C 173 125, 257 125, 257 164 L 257 184 C 257 208, 238 223, 215 223 C 192 223, 173 208, 173 184 Z" fill="#0d0d0d" stroke="#a3a3a3" stroke-width="1.5" />
+      <path d="M 168 166 C 166 136, 185 114, 216 113 C 244 112, 264 132, 262 166 C 254 148, 236 140, 212 142 C 193 144, 178 153, 168 166 Z" fill="#1c1c1c" stroke="#ffffff" stroke-width="1.5" />
 
-      <rect x="179" y="164" width="31" height="17" rx="4" fill="#062836" stroke="#22d3ee" stroke-width="1.8" />
-      <rect x="220" y="164" width="31" height="17" rx="4" fill="#1a1235" stroke="#a78bfa" stroke-width="1.8" />
-      <line x1="210" y1="171" x2="220" y2="171" stroke="#94a3b8" stroke-width="1.8" />
-      <line x1="184" y1="177" x2="193" y2="167" stroke="#67e8f9" stroke-width="1.4" opacity="0.7" />
-      <line x1="225" y1="177" x2="234" y2="167" stroke="#c4b5fd" stroke-width="1.4" opacity="0.7" />
+      <!-- Vintage Spectacles with Silver Glint -->
+      <rect x="179" y="164" width="31" height="17" rx="4" fill="#090909" stroke="#ffffff" stroke-width="1.8" />
+      <rect x="220" y="164" width="31" height="17" rx="4" fill="#090909" stroke="#d4d4d4" stroke-width="1.8" />
+      <line x1="210" y1="171" x2="220" y2="171" stroke="#a3a3a3" stroke-width="1.8" />
+      <line x1="184" y1="177" x2="193" y2="167" stroke="#ffffff" stroke-width="1.5" opacity="0.85" />
+      <line x1="225" y1="177" x2="234" y2="167" stroke="#e5e5e5" stroke-width="1.5" opacity="0.75" />
 
-      <path d="M 205 198 Q 215 204 225 198" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
+      <!-- Calm Noir Expression -->
+      <path d="M 205 198 Q 215 204 225 198" fill="none" stroke="#d4d4d4" stroke-width="1.6" stroke-linecap="round" />
 
-      <rect x="110" y="176" width="210" height="22" fill="url(#scanGrad)" class="scanline" />
+      <!-- Projector Light Sweep -->
+      <rect x="110" y="176" width="210" height="24" fill="url(#beamSweep)" class="scanline" />
     </g>
 
-    <!-- Floating Code Glyphs -->
+    <!-- Floating Monochrome Glyphs -->
     <g class="glyph1">
-      <rect x="52" y="128" width="44" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1" />
-      <text x="74" y="144" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700" class="mono">&lt;/&gt;</text>
+      <rect x="52" y="128" width="44" height="24" rx="6" fill="#0d0d0d" stroke="#737373" stroke-width="1" />
+      <text x="74" y="144" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" class="mono">&lt;/&gt;</text>
     </g>
     <g class="glyph2">
-      <rect x="334" y="218" width="44" height="24" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1" />
-      <text x="356" y="234" text-anchor="middle" fill="#a78bfa" font-size="11" font-weight="700" class="mono">{ }</text>
+      <rect x="334" y="218" width="44" height="24" rx="6" fill="#0d0d0d" stroke="#737373" stroke-width="1" />
+      <text x="356" y="234" text-anchor="middle" fill="#d4d4d4" font-size="11" font-weight="700" class="mono">{ }</text>
     </g>
 
     <!-- Bottom Terminal Prompt -->
-    <line x1="1" y1="342" x2="429" y2="342" stroke="#1e293b" stroke-width="1" />
+    <line x1="1" y1="342" x2="429" y2="342" stroke="#262626" stroke-width="1" />
     <text x="18" y="368" font-size="12" class="mono">
-      <tspan fill="#22d3ee" font-weight="700">dipesh@github</tspan><tspan fill="#64748b">:~$</tspan>
-      <tspan fill="#e2e8f0"> whoami </tspan><tspan fill="#a78bfa">--reverse</tspan>
+      <tspan fill="#ffffff" font-weight="700">dipesh@noir</tspan><tspan fill="#737373">:~$</tspan>
+      <tspan fill="#d4d4d4"> whoami </tspan><tspan fill="#ffffff">--reverse</tspan>
     </text>
-    <rect x="262" y="356" width="8" height="15" rx="1.5" fill="#22d3ee" class="cursor" />
+    <rect x="248" y="356" width="8" height="15" rx="1" fill="#ffffff" class="cursor" />
   </g>
 
-  <!-- RIGHT PANEL: SYSTEM NEOFETCH + TELEMETRY (444..1200) -->
+  <!-- RIGHT PANEL: CLASSIC CINEMA DOSSIER & TELEMETRY (444..1200) -->
   <g>
-    <rect x="444.75" y="0.75" width="754.5" height="388.5" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
-    <rect x="476" y="0.75" width="692" height="2" rx="1" fill="url(#accentGrad)" opacity="0.85" />
+    <rect x="444.75" y="0.75" width="754.5" height="388.5" rx="14" fill="url(#noirCard)" stroke="#262626" stroke-width="1.5" />
+    <rect x="476" y="0.75" width="692" height="2" rx="1" fill="url(#silverRule)" opacity="0.9" />
 
     <!-- Header Row -->
-    <text x="472" y="30" fill="#22d3ee" font-size="10.5" font-weight="700" letter-spacing="1.8" class="mono">// 01. SYSTEM_IDENTITY</text>
-    <text x="472" y="58" font-size="25" font-weight="700" fill="#f8fafc" class="sans">Dipesh Verma</text>
-    <text x="644" y="57" font-size="14" fill="#a78bfa" class="mono">@codewithdipeshh</text>
+    <text x="472" y="30" fill="#a3a3a3" font-size="10.5" font-weight="700" letter-spacing="2" class="mono">ACT I // CAST &amp; CREDITS</text>
+    <text x="472" y="59" font-size="27" font-weight="700" fill="#ffffff" class="serif">Dipesh Verma</text>
+    <text x="658" y="58" font-size="13.5" fill="#a3a3a3" class="mono">@codewithdipeshh</text>
 
-    <!-- Status Pill -->
-    <rect x="1028" y="23" width="144" height="28" rx="14" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" stroke-opacity="0.65" stroke-width="1" />
-    <circle cx="1045" cy="37" r="4" fill="#10b981" class="beacon" />
-    <text x="1057" y="41" fill="#34d399" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">OPEN TO BUILD</text>
+    <!-- Classic On-Set Status Badge -->
+    <rect x="1028" y="23" width="144" height="28" rx="14" fill="#141414" stroke="#e5e5e5" stroke-opacity="0.75" stroke-width="1" />
+    <circle cx="1045" cy="37" r="4" fill="#ffffff" class="beacon" />
+    <text x="1057" y="41" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="1" class="mono">NOW SHOWING</text>
 
-    <line x1="472" y1="74" x2="1172" y2="74" stroke="#1e293b" stroke-width="1" />
+    <line x1="472" y1="74" x2="1172" y2="74" stroke="#262626" stroke-width="1" />
 
-    <!-- Neofetch Spec Lines -->
+    <!-- Dotted Leader Dossier Rows -->
     <g font-size="13" class="mono">
-      <circle cx="478" cy="102" r="3" fill="#22d3ee" />
-      <text x="492" y="106" fill="#94a3b8" font-weight="600">ROLE</text>
-      <line x1="538" y1="102" x2="928" y2="102" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
-      <text x="1172" y="106" text-anchor="end" fill="#f8fafc" font-weight="600">Creative MERN Stack Developer</text>
+      <circle cx="478" cy="102" r="2.8" fill="#ffffff" />
+      <text x="492" y="106" fill="#737373" font-weight="600">ROLE</text>
+      <line x1="538" y1="102" x2="928" y2="102" stroke="#333333" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="106" text-anchor="end" fill="#ffffff" font-weight="700">Creative MERN Stack Developer</text>
 
-      <circle cx="478" cy="133" r="3" fill="#a78bfa" />
-      <text x="492" y="137" fill="#94a3b8" font-weight="600">STACK</text>
-      <line x1="546" y1="133" x2="880" y2="133" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
-      <text x="1172" y="137" text-anchor="end" fill="#e2e8f0">MongoDB · Express · React · Node.js</text>
+      <circle cx="478" cy="133" r="2.8" fill="#d4d4d4" />
+      <text x="492" y="137" fill="#737373" font-weight="600">STACK</text>
+      <line x1="546" y1="133" x2="880" y2="133" stroke="#333333" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="137" text-anchor="end" fill="#e5e5e5">MongoDB · Express · React · Node.js</text>
 
-      <circle cx="478" cy="164" r="3" fill="#22d3ee" />
-      <text x="492" y="168" fill="#94a3b8" font-weight="600">CRAFT</text>
-      <line x1="546" y1="164" x2="904" y2="164" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
-      <text x="1172" y="168" text-anchor="end" fill="#e2e8f0">Figma · HTML5 · CSS3 · Modern JS</text>
+      <circle cx="478" cy="164" r="2.8" fill="#a3a3a3" />
+      <text x="492" y="168" fill="#737373" font-weight="600">CRAFT</text>
+      <line x1="546" y1="164" x2="904" y2="164" stroke="#333333" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="168" text-anchor="end" fill="#e5e5e5">Figma · HTML5 · CSS3 · Modern JS</text>
 
-      <circle cx="478" cy="195" r="3" fill="#38bdf8" />
-      <text x="492" y="199" fill="#94a3b8" font-weight="600">PORTFOLIO</text>
-      <line x1="578" y1="195" x2="958" y2="195" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
-      <text x="1172" y="199" text-anchor="end" fill="#38bdf8" font-weight="600">dipeshh-verma.netlify.app</text>
+      <circle cx="478" cy="195" r="2.8" fill="#ffffff" />
+      <text x="492" y="199" fill="#737373" font-weight="600">PORTFOLIO</text>
+      <line x1="578" y1="195" x2="958" y2="195" stroke="#333333" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="199" text-anchor="end" fill="#ffffff" font-weight="600">dipeshh-verma.netlify.app</text>
 
-      <circle cx="478" cy="226" r="3" fill="#a78bfa" />
-      <text x="492" y="230" fill="#94a3b8" font-weight="600">CONTACT</text>
-      <line x1="562" y1="226" x2="950" y2="226" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
-      <text x="1172" y="230" text-anchor="end" fill="#e2e8f0">dipeshverma81122@gmail.com</text>
+      <circle cx="478" cy="226" r="2.8" fill="#d4d4d4" />
+      <text x="492" y="230" fill="#737373" font-weight="600">CONTACT</text>
+      <line x1="562" y1="226" x2="950" y2="226" stroke="#333333" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="230" text-anchor="end" fill="#e5e5e5">dipeshverma81122@gmail.com</text>
 
-      <circle cx="478" cy="257" r="3" fill="#10b981" />
-      <text x="492" y="261" fill="#94a3b8" font-weight="600">PHILOSOPHY</text>
-      <line x1="586" y1="257" x2="958" y2="257" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6" />
-      <text x="1172" y="261" text-anchor="end" fill="#c4b5fd" font-weight="600">"Always think in reverse"</text>
+      <circle cx="478" cy="257" r="2.8" fill="#ffffff" />
+      <text x="492" y="261" fill="#737373" font-weight="600">MOTTO</text>
+      <line x1="554" y1="257" x2="958" y2="257" stroke="#333333" stroke-width="1.2" stroke-dasharray="2 6" />
+      <text x="1172" y="261" text-anchor="end" fill="#ffffff" font-style="italic" class="serif">"Always think in reverse"</text>
     </g>
 
-    <line x1="472" y1="283" x2="1172" y2="283" stroke="#1e293b" stroke-width="1" />
+    <line x1="472" y1="283" x2="1172" y2="283" stroke="#262626" stroke-width="1" />
 
-    <!-- Bottom 4-Tile Telemetry Bar (Synced dynamically by scripts/update-profile.mjs) -->
+    <!-- Bottom 4-Tile Film Slate Bar (Synced dynamically by scripts/update-profile.mjs) -->
     <!-- @sync:telemetry-start -->
     <g>
-      <rect x="472" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
-      <text x="488" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">ARCHITECTURE</text>
-      <text x="488" y="349" fill="#22d3ee" font-size="20" font-weight="700" class="sans">MERN</text>
-      <text x="556" y="348" fill="#475569" font-size="10.5" class="mono">FULL-STACK</text>
+      <rect x="472" y="299" width="166" height="68" rx="10" fill="#050505" stroke="#262626" stroke-width="1" />
+      <text x="488" y="320" fill="#737373" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">ARCHITECTURE</text>
+      <text x="488" y="349" fill="#ffffff" font-size="20" font-weight="700" class="serif">MERN</text>
+      <text x="560" y="348" fill="#737373" font-size="10.5" class="mono">FULL-STACK</text>
 
-      <rect x="650" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
-      <text x="666" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">UI / DESIGN</text>
-      <text x="666" y="349" fill="#a78bfa" font-size="20" font-weight="700" class="sans">Figma</text>
-      <text x="734" y="348" fill="#475569" font-size="10.5" class="mono">+ MOTION</text>
+      <rect x="650" y="299" width="166" height="68" rx="10" fill="#050505" stroke="#262626" stroke-width="1" />
+      <text x="666" y="320" fill="#737373" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">UI / DESIGN</text>
+      <text x="666" y="349" fill="#e5e5e5" font-size="20" font-weight="700" class="serif">Figma</text>
+      <text x="734" y="348" fill="#737373" font-size="10.5" class="mono">+ MOTION</text>
 
-      <rect x="828" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
-      <text x="844" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">TOOLKIT</text>
-      <text x="844" y="349" fill="#f8fafc" font-size="20" font-weight="700" class="sans">18+</text>
-      <text x="892" y="348" fill="#475569" font-size="10.5" class="mono">CLOUD &amp; DEV</text>
+      <rect x="828" y="299" width="166" height="68" rx="10" fill="#050505" stroke="#262626" stroke-width="1" />
+      <text x="844" y="320" fill="#737373" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">TOOLKIT</text>
+      <text x="844" y="349" fill="#ffffff" font-size="20" font-weight="700" class="serif">18+</text>
+      <text x="892" y="348" fill="#737373" font-size="10.5" class="mono">CLOUD &amp; DEV</text>
 
-      <rect x="1006" y="299" width="166" height="68" rx="10" fill="#060910" stroke="#172033" stroke-width="1" />
-      <text x="1022" y="320" fill="#64748b" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">LOCAL TIME</text>
-      <text x="1022" y="349" fill="#34d399" font-size="20" font-weight="700" class="sans">IST</text>
-      <text x="1062" y="348" fill="#475569" font-size="10.5" class="mono">UTC +5:30</text>
+      <rect x="1006" y="299" width="166" height="68" rx="10" fill="#050505" stroke="#262626" stroke-width="1" />
+      <text x="1022" y="320" fill="#737373" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">LOCAL TIME</text>
+      <text x="1022" y="349" fill="#e5e5e5" font-size="20" font-weight="700" class="serif">IST</text>
+      <text x="1062" y="348" fill="#737373" font-size="10.5" class="mono">UTC +5:30</text>
     </g>
     <!-- @sync:telemetry-end -->
   </g>
